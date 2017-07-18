@@ -1,4 +1,4 @@
-Berryboot updating Openelec
+[Berryboot updating Openelec] (https://github.com/maxnet/berryboot/issues/151)
 
 1) Download openelec system files. Get the *SYSTEM* file
 
