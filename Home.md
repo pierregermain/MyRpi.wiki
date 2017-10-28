@@ -1,7 +1,7 @@
 # LibreELEC
 
-https://libreelec.wiki
-https://libreelec.wiki/installing_libreelec_on_the_rpi
+ - https://libreelec.wiki
+ - https://libreelec.wiki/installing_libreelec_on_the_rpi
 
 
 Steps
