@@ -2,7 +2,7 @@
 
 https://libreelec.wiki
 
-Pasos
+Steps
 
 1. Gparted
 2. Download from libreelec
