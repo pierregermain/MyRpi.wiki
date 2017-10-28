@@ -6,7 +6,7 @@ https://libreelec.wiki/installing_libreelec_on_the_rpi
 
 Steps
 
-1. Gparted
+1. Gparted: Partition table + ext4
 2. Download from libreelec
 3. Install to SD
 
