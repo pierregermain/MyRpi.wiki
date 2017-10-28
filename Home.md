@@ -6,8 +6,8 @@
 
 Steps
 
-1. Gparted: Do your Partition table.
-1. Gparted: Format as ext4.
+1. Gparted: Do your Partition table (optional)
+1. Gparted: Format as ext4 (optional)
 2. Download from libreelec the USB Creator (optional)
 3. Install to SD with USB Creator or do https://libreelec.wiki/installation#installing
 4. Have a beer
