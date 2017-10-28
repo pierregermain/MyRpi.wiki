@@ -2,6 +2,13 @@
 
 https://libreelec.wiki
 
+Pasos
+
+1. Gparted
+2. Download from libreelec
+3. Install to SD
+
+
 # Berryboot
 
 [Berryboot: updating Openelec](https://github.com/maxnet/berryboot/issues/151)
