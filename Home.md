@@ -6,9 +6,11 @@
 
 Steps
 
-1. Gparted: Partition table + ext4
-2. Download from libreelec
-3. Install to SD: https://libreelec.wiki/installation#installing
+1. Gparted: Do your Partition table.
+1. Gparted: Format as ext4.
+2. Download from libreelec the USB Creator (optional)
+3. Install to SD with USB Creator or do https://libreelec.wiki/installation#installing
+4. Have a beer
 
 
 # Berryboot
