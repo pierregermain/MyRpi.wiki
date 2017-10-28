@@ -13,6 +13,11 @@ Steps
 3. Install to SD with USB Creator **or** do https://libreelec.wiki/installation#installing
 4. Have a beer
 
+ssh: root/libreelec
+
+Configure Audio :)
+
+
 
 # Berryboot
 
