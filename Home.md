@@ -8,7 +8,7 @@ Steps
 
 1. Gparted: Partition table + ext4
 2. Download from libreelec
-3. Install to SD
+3. Install to SD: https://libreelec.wiki/installation#installing
 
 
 # Berryboot
